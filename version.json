@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/OwakoSayi/gigzi-uk-releases/releases/latest/download/gigzi-uk-driver.apk",
+  "releaseNotes": "First UK release",
+  "forceUpdate": false,
+  "minSupportedVersionCode": 1
+}
